@@ -4,7 +4,7 @@ namespace WebDogApp.Models.Breed
 {
     public class BreedPairViewModel
     {
-        public int id { get; set; }
+        public int Id { get; set; }
         [Display(Name = "Breed")]
         public string Name { get; set; } = null!;
     }
